@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Presupuestador Pro | PATRIC SOFT ®</title>
+    <link rel="icon" href="https://fav.farm/📄">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">PATRIC SOFT ®</div>
+    <p>HERRAMIENTA DE PRESUPUESTOS PROFESIONALES</p>
+</header>
+
+<div class="container">
+    <section class="booking-form">
+        <h2>1. Información del Cliente</h2>
+        <div class="user-data">
+            <div class="input-group">
+                <i class="fas fa-user-tie"></i>
+                <input type="text" id="client-business" placeholder="Nombre del Cliente o Empresa">
+            </div>
+            <div class="input-group">
+                <i class="fas fa-phone"></i>
+                <input type="text" id="client-phone" placeholder="WhatsApp (Ej: 5492657...)">
+            </div>
+        </div>
+    </section>
+
+    <section class="budget-items">
+        <h2>2. Detalle de los Servicios</h2>
+        <div id="items-container">
+            <div class="item-row">
+                <input type="text" class="item-desc" placeholder="Descripción del servicio">
+                <input type="number" class="item-price" placeholder="Precio $" oninput="calcularTotal()">
+            </div>
+        </div>
+        <button class="btn-add-item" onclick="addItem()">
+            <i class="fas fa-plus-circle"></i> AGREGAR ÍTEM
+        </button>
+    </section>
+
+    <section class="total-section">
+        <div class="total-box-budget">
+            <span>MONTO TOTAL ESTIMADO:</span>
+            <strong id="total-display">$0</strong>
+        </div>
+    </section>
+
+    <button class="btn-send-budget" onclick="enviarPresupuesto()">
+        <i class="fab fa-whatsapp"></i> ENVIAR PRESUPUESTO POR WHATSAPP
+    </button>
+</div>
+
+<footer>
+    <p>PATRIC SOFT ® | Villa Mercedes, San Luis</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
